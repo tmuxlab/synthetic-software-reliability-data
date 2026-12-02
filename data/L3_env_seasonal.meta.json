@@ -1,0 +1,21 @@
+{
+  "name": "L3_env_seasonal",
+  "days": 90,
+  "seed": 1085,
+  "release_days": [
+    18,
+    45,
+    73
+  ],
+  "profile": {
+    "a": 280,
+    "b": 0.032,
+    "env_week_amp": 0.18,
+    "env_noise": 0.12,
+    "env_spike_prob": 0.06,
+    "env_spike_amp": 0.35,
+    "w_env": 0.75,
+    "negbin_k": 15
+  },
+  "created_at": "2026-01-15T12:01:05.794648Z"
+}

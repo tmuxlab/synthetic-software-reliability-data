@@ -1,0 +1,21 @@
+{
+  "name": "S3_release_shift",
+  "days": 21,
+  "seed": 1034,
+  "release_days": [
+    21
+  ],
+  "profile": {
+    "a": 120,
+    "b": 0.1,
+    "negbin_k": 10,
+    "release_ramp": 2.0,
+    "release_env_bump": 0.15,
+    "release_change_bump": 9.0,
+    "release_sev_bump": 0.18,
+    "release_backlog_bump": 12,
+    "w_rel": 0.8,
+    "inject_coef": 0.2
+  },
+  "created_at": "2026-01-15T12:01:05.783088Z"
+}

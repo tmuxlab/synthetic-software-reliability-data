@@ -1,0 +1,22 @@
+{
+  "name": "L2_change_injection",
+  "days": 90,
+  "seed": 1068,
+  "release_days": [
+    18,
+    45,
+    69
+  ],
+  "profile": {
+    "a": 300,
+    "b": 0.028,
+    "base_changes": 5.5,
+    "release_change_bump": 9.0,
+    "change_burst_prob": 0.08,
+    "change_burst_amp": 9.0,
+    "inject_coef": 0.25,
+    "negbin_k": 7,
+    "w_chg": 0.12
+  },
+  "created_at": "2026-01-15T12:01:05.790766Z"
+}
